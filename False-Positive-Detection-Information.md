@@ -8,11 +8,11 @@ This is a system designed to detect possible false positives, which are then sen
 
 ## How it works:
 
-When the app takes action on an item (Report/Filter/Remove) it will remember this action for 7 days.
+- When the app takes action on an item (Report/Filter/Remove) it will remember this action for 7 days.
 
-If a moderator approves the item again within these 7 days, the system will then mark it as a possible false positive.
+- If a moderator approves the item again within these 7 days, the system will then mark it as a possible false positive.
 
-Once per week it will then check each item again, if they are still public and approved it will take the text of each item and sends it as a modmail to the developer.
+- Once per week it will then check each item again, if they are still public and approved it will take the text of each item and sends it as a modmail to the developer.
 
 ## Regarding Privacy:
 
