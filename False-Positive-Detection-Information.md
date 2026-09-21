@@ -1,6 +1,6 @@
-# Information regarding data collection
+# Information regarding false positive detection
 
-## Data collection is an opt-in system. It is disabled by default!
+## False Positive Detection is an opt-in system. It is disabled by default!
 
 The app includes the setting **"Help Improve the App (False Positive Collection)"**.
 
