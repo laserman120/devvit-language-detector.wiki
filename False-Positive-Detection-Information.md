@@ -32,7 +32,7 @@ This is a system designed to detect possible false positives, which are then sen
 
 Every report is first checked manually to verify if the messages are indeed false positives. 
 
-These false positives are added to the apps test data, a collection of different messages in different languages used to benchmark the accuracy of the app.
+These false positives are added to the apps test data, a collection of different messages in different languages used to benchmark the accuracy of the app. Not every false positive can be added to the test data, some messages will feature too much or nearly complete overlap between two languages, making accurate detection impossible, these will still be used to improve overall detection, but cannot be included in the test data.
 
 Every release is tested against this data, if it has a false positive in the "High Accuracy" setting it will not be published.
 
